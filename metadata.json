@@ -1,0 +1,6 @@
+{
+  "name": "BriefReady",
+  "description": "Turn vague client requests into clear, verified, actionable project briefs with exact-quote analysis, synchronized checklists, and server-backed sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
